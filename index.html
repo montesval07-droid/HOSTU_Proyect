@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HOSTU</title>
+    <link rel="stylesheet" href="style.css"> 
+    <link rel="icon" type="image/png" href="favicon.png">
+    
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    
+<header class="hero-section">
+    <video autoplay muted loop id="heroVideo">
+        <source src="viaje.mp4" type="video/mp4"> 
+        Tu navegador no soporta el video de fondo.
+    </video>
+    
+    <div class="navbar">
+        <div class="logo">Análisis de Turismo</div>
+        <nav>
+            <ul>
+                <li><a href="#">Inicio</a></li>
+                <li><a href="#about-us">Introducción</a></li>
+                <li><a href="#top-paises">TOP Países</a></li>
+                <li><a href="#galeria">Galería</a></li>
+                <li><a href="#contacto">Contacto</a></li>
+            </ul>
+        </nav>
+    </div>
+    <div class="hero-content">
+        <h1>_____________________________</h1>
+        <h1>Descubre los Destinos</h1>
+        <h1> Más Populares del Mundo</h1>
+        <h1>_____________________________</h1>
+        <p>Un análisis de las naciones que atraen a millones de viajeros anualmente.</p>
+    </div>
+</header>
+
+<main>
+    
+<section id="about-us" class="about-us-section">
+        <div class="about-us-content">
+            <h2>Introducción al Fenómeno Turístico</h2>
+            <p>El turismo internacional es un motor clave de la economía global y un indicador cultural. Analizamos los factores que posicionan a estos países como los destinos favoritos de los turistas. Factores clave: Patrimonio Histórico, Infraestructura, Seguridad y Promoción Cultural.</p>
+            <button class="btn-primary">Ver TOP Países</button>
+        </div>
+        <div class="about-us-images">
+            <img src="img/mapa.jpg" alt="Mapa Mundial">
+            <img src="img/aviones.jpg" alt="Avión">
+        </div>
+    </section>
+
+    
+<section id="top-paises" class="countries-section">
+        <h2>🏆 TOP 10 Países Más Visitados</h2>
+        
+        <div class="country-sub-section">
+            <h3>Los 5 Destinos Líderes</h3>
+            <div class="country-grid">
+                
+                <article class="country-card" data-pais="Francia">
+                    <img src="img/francia.jpg" alt="Francia">
+                    <h3>1. Francia 🇫🇷</h3>
+                    <p>Líder mundial por su diversidad cultural, gastronomía y monumentos como la Torre Eiffel y el Louvre.</p>
+                    <button class="btn-details" data-pais="Francia">Dato Curioso</button>
+                </article>
+
+                <article class="country-card" data-pais="España">
+                    <img src="img/españa.jpg" alt="España">
+                    <h3>2. España 🇪🇸</h3>
+                    <p>Atrae a millones por sus costas, el arte de Gaudí, el flamenco y su historia milenaria.</p>
+                    <button class="btn-details" data-pais="España">Dato Curioso</button>
+                </article>
+                
+                <article class="country-card" data-pais="Estados Unidos">
+                    <img src="img/usa.jpg" alt="Estados Unidos">
+                    <h3>3. Estados Unidos 🇺🇸</h3>
+                    <p>Grandes ciudades como Nueva York y paisajes diversos como el Gran Cañón.</p>
+                    <button class="btn-details" data-pais="Estados Unidos">Dato Curioso</button>
+                </article>
+
+                <article class="country-card" data-pais="China">
+                    <img src="img/china.jpg" alt="China">
+                    <h3>4. China 🇨🇳</h3>
+                    <p>Hogar de la Gran Muralla y una civilización con miles de años de historia registrada.</p>
+                    <button class="btn-details" data-pais="China">Dato Curioso</button>
+                </article>
+                
+                <article class="country-card" data-pais="Italia">
+                    <img src="img/italia.jpg" alt="Italia">
+                    <h3>5. Italia 🇮🇹</h3>
+                    <p>Cuna del Imperio Romano, famosa por la pasta, el Coliseo y la belleza artística.</p>
+                    <button class="btn-details" data-pais="Italia">Dato Curioso</button>
+                </article>
+                
+            </div>
+        </div>
+        
+        <div class="country-sub-section sub-section-bottom">
+            <h3>Países en Crecimiento Turístico (Lugares 6 al 10)</h3>
+            <div class="country-grid">
+                
+                <article class="country-card" data-pais="Turquía">
+                    <img src="img/turquia.jpg" alt="Turquía">
+                    <h3>6. Turquía 🇹🇷</h3>
+                    <p>Puente entre Europa y Asia, con sitios históricos como Estambul y Capadocia.</p>
+                    <button class="btn-details" data-pais="Turquía">Dato Curioso</button>
+                </article>
+
+                <article class="country-card" data-pais="México">
+                    <img src="img/mexico2.jpg" alt="México">
+                    <h3>7. México 🇲🇽</h3>
+                    <p>Conocido por su cultura maya, azteca, playas y su rica gastronomía.</p>
+                    <button class="btn-details" data-pais="México">Dato Curioso</button>
+                </article>
+                
+                <article class="country-card" data-pais="Reino Unido">
+                    <img src="img/reinounido.jpg" alt="Reino Unido">
+                    <h3>8. Reino Unido 🇬🇧</h3>
+                    <p>Londres, la familia real y castillos históricos atraen a millones de visitantes.</p>
+                    <button class="btn-details" data-pais="Reino Unido">Dato Curioso</button>
+                </article>
+                
+                <article class="country-card" data-pais="Alemania">
+                    <img src="img/alemania.jpg" alt="Alemania">
+                    <h3>9. Alemania 🇩🇪</h3>
+                    <p>Famosa por su historia, festivales (Oktoberfest) y eficiencia industrial.</p>
+                    <button class="btn-details" data-pais="Alemania">Dato Curioso</button>
+                </article>
+
+                <article class="country-card" data-pais="Grecia">
+                    <img src="img/grecia.jpg" alt="Grecia">
+                    <h3>10. Grecia 🇬🇷</h3>
+                    <p>Cuna de la democracia y la filosofía, con islas y ruinas antiguas impresionantes.</p>
+                    <button class="btn-details" data-pais="Grecia">Dato Curioso</button>
+                </article>
+
+            </div>
+        </div>
+
+
+        <div id="result-js" class="js-result">
+            <p id="texto-curioso">Haz clic en un botón para conocer un dato interesante sobre el país.</p>
+        </div>
+    </section>
+
+    
+<section id="galeria" class="gallery-section">
+        <h2>Imágenes de los Destinos Estrellas</h2>
+        <div class="gallery-grid">
+            <img src="img/francia.jpg" alt="Torre Eiffel, París">
+            <img src="img/02.jpg" alt="Sagrada Familia, Barcelona">
+            <img src="img/usa.jpg" alt="Times Square, Nueva York">
+            <img src="img/roma.jpg" alt="Gran Muralla China">
+            <img src="img/italia.jpg" alt="Coliseo, Roma">
+            
+            <img src="img/cueva.jpg" alt="Santa Sofía, Estambul">
+            <img src="img/spain.jpg" alt="Pirámides de Chichén Itzá, México">
+            <img src="img/london.jpg" alt="Big Ben, Londres">
+            <img src="img/france.jpg" alt="Puerta de Brandeburgo, Berlín">
+            <img src="img/tur.jpg" alt="Partenón, Atenas">
+
+            <img src="img/menu.jpg" alt="Playa paradisíaca (Imagen 11)">
+            <img src="img/muralla.jpg" alt="Paisaje de montaña (Imagen 12)"> 
+            <img src="img/ua.jpg" alt="Vista nocturna de ciudad (Imagen 13)"> 
+            <img src="img/playa.jpg" alt="Monumento histórico (Imagen 14)"> 
+            <img src="img/puente.jpg" alt="Calles antiguas (Imagen 15)"> 
+        </div>
+    </section>
+
+</main>
+
+    
+<footer id="contacto" class="main-footer">
+        <div class="footer-grid">
+            <div class="footer-column about">
+                <h3>Acerca del Proyecto</h3>
+                <p>Análisis de datos de turismo global. Proyecto desarrollado con HTML, CSS y JavaScript.</p>
+            </div>
+            <div class="footer-column quick-links">
+                <h3>Enlaces Rápidos</h3>
+                <ul>
+                    <li><a href="#about-us">Introducción</a></li>
+                    <li><a href="#top-paises">Destinos</a></li>
+                    <li><a href="#galeria">Galería</a></li>
+                </ul>
+            </div>
+            <div class="footer-column contact-info">
+                <h3>Contacto</h3>
+                <p><i class="fas fa-envelope"></i> hostu@hotmail.com</p>
+            </div>
+            <div class="footer-column social-media">
+                <h3>Fuentes de Datos</h3>
+                <p>Organización Mundial del Turismo (OMT), Statista.</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2025 Proyecto de Análisis Turístico.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
